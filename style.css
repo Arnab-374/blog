@@ -58,3 +58,28 @@ a:hover::before,
 a:focus-visible::before {
   transform: translateY(-50%) scaleY(1);
 }
+
+.blog-title a {
+  font-weight: 600;
+}
+
+.blog-description {
+  font-weight: 400;
+  padding-bottom: 12px;
+}
+
+.back-button {
+  font-weight: 600;
+}
+
+.content  {
+  padding-left: 12px;
+  margin-bottom: 12px;
+}
+
+.timestamp {
+  font-size: 16px;
+  color: #2E2D2B;
+  padding-left: 12px;
+  margin-bottom: 8px;
+}
