@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono&display=swap');
+
+body {
+  margin: auto;
+  max-width: 800px;
+  padding: 20px;
+  text-align: left;
+  font-size: 20px;
+  font-family: "Space Mono", monospace;
+  color: #1C1C1C;
+  font-weight: 500;
+  background: #FAF8F0;
+}
+
+.main-heading {
+  font-size: 25px;
+  font-weight: 600;
+  padding-left: 12px;
+}
+
+.main-paragraph {
+  padding-left: 12px;
+}
+
+
+ul.main-list {
+  list-style: none;
+  padding: 0;
+}
+
+ul.main-list li a {
+  text-decoration: none;
+  color: #151515;
+}
+
+a {
+  position: relative;
+  text-decoration: none;
+  color: #A39E8F;
+  padding-left: 12px;
+  display: inline-block;
+}
+
+a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%) scaleY(0); 
+  width: 3px;
+  height: 75%;
+  background-color: #A39E8F;
+  border-radius: 2px;
+  transition: transform 0.2s ease;
+}
+
+a:hover::before,
+a:focus-visible::before {
+  transform: translateY(-50%) scaleY(1);
+}
