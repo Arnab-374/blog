@@ -83,3 +83,22 @@ a:focus-visible::before {
   padding-left: 12px;
   margin-bottom: 8px;
 }
+
+.img_for_show {
+  display: block;
+  max-width: 90%;
+  height: auto;
+  margin-top: 15px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 2px;
+  border: 1px solid #2E2D2B;
+}
+
+.img_caption {
+  text-align: center;
+  font-size: 14px;
+  color: #2E2D2B;
+  margin-bottom: 12px;
+  margin-top: 0;
+}
